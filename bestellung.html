@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestellung · Austrian Accounting Company</title>
+<link rel="stylesheet" href="stil.css">
+<script src="formulare.js" defer></script>
+<script src="cookies.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header><div class="wrap top"><a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Austrian Accounting Company</a>
+<nav aria-label="Hauptnavigation"><a href="index.html#funktionen">Funktionen</a><a href="index.html#tarife">Tarife</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav></div></header>
+<main id="inhalt" tabindex="-1" class="wrap content">
+<h1>Bestellung</h1>
+<noscript><p>Für die Bestellung muss JavaScript aktiviert sein.</p></noscript>
+<form id="order" hidden>
+  <label for="plan">Tarif</label>
+  <select id="plan"><option value="ear">EAR · 9,90 € pro Monat inkl. USt.</option><option value="dbh">DBH · 18,40 € pro Monat inkl. USt.</option></select>
+  <label for="company">Unternehmensname (Pflichtfeld)</label>
+  <input id="company" autocomplete="organization" required maxlength="100">
+  <p>Die <a href="lizenz.html">Lizenzbedingungen</a> erläutern Nutzung, Laufzeit und Kündigung. Informationen zur Verarbeitung deiner Angaben findest du in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  <button type="submit">Bestellung prüfen</button>
+</form>
+<section id="order-review" hidden aria-labelledby="review-heading">
+  <h2 id="review-heading" tabindex="-1">Bestellübersicht</h2>
+  <dl class="facts">
+    <dt>Tarif und Preis</dt><dd id="review-plan"></dd>
+    <dt>Unternehmen</dt><dd id="review-company"></dd>
+  </dl>
+  <div class="order-actions">
+    <button id="order-edit" type="button">Angaben ändern</button>
+    <button id="order-confirm" type="button">Kostenpflichtig bestellen</button>
+  </div>
+</section>
+<p id="result" class="status" role="status" tabindex="-1"></p>
+<p><a href="index.html#tarife">Zurück zu den Tarifen</a></p>
+</main>
+<footer><div class="wrap"><p><strong>Austrian Accounting Company</strong> · Wien, Österreich</p><nav aria-label="Rechtliche Informationen"><a href="barrierefreiheit.html">Barrierefreiheit</a><a href="medien.html">Medienrechte</a><a href="lizenz.html">Lizenz</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav></div></footer>
+</body>
+</html>
+
